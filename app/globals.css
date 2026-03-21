@@ -1429,6 +1429,11 @@ h3,
 
 /* ── Mobile — убираем фиксированные высоты, обычный скролл ── */
 @media (max-width: 768px) {
+  /* Container: расширить на мобильном */
+  .container {
+    width: calc(100% - 16px);
+  }
+
   /* Convoy hero: чуть короче, чтобы был намёк на контент ниже */
   .convoy-screen {
     height: 85dvh;
@@ -1441,7 +1446,7 @@ h3,
     height: auto;
     min-height: auto;
     overflow: visible;
-    padding: 56px 0 48px;
+    padding: 48px 0 40px;
   }
 
   .about-grid {
