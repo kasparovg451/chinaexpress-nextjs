@@ -1427,9 +1427,101 @@ h3,
   }
 }
 
+/* ── Mobile — убираем фиксированные высоты, обычный скролл ── */
 @media (max-width: 768px) {
+  /* Convoy hero: чуть короче, чтобы был намёк на контент ниже */
+  .convoy-screen {
+    height: 85dvh;
+  }
+
+  /* Все snap-секции: авто-высота, обычный скролл */
+  .calculator-section,
+  .about-section,
+  .faq-section {
+    height: auto;
+    min-height: auto;
+    overflow: visible;
+    padding: 64px 0 56px;
+  }
+
+  .site-footer {
+    height: auto;
+    min-height: auto;
+    overflow: visible;
+  }
+
+  /* Калькулятор: одна колонка */
   .calculator-grid {
     grid-template-columns: 1fr;
+  }
+
+  /* Методы доставки: 2×2 → 2 колонки нормально, оставим */
+  .calc-methods-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  /* Result box: полная ширина */
+  .result-box {
+    padding: 20px;
+  }
+
+  .result-amount {
+    font-size: 2.4rem;
+  }
+
+  /* About: одна колонка */
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  /* Статы: горизонтально */
+  .about-stats {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .stat-card {
+    flex: 1 1 140px;
+    padding: 20px;
+  }
+
+  .stat-number {
+    font-size: 2rem;
+  }
+
+  /* FAQ + контакты: одна колонка */
+  .faq-grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  /* Заголовок hero: меньше */
+  .title-hero .title-china,
+  .title-hero .title-express {
+    font-size: clamp(3.5rem, 16vw, 7rem);
+  }
+
+  /* Footer */
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 6px;
+    text-align: center;
+  }
+
+  /* Хедер */
+  .site-nav {
+    display: none;
+  }
+
+  .site-header {
+    padding: 0 20px;
   }
 }
 
